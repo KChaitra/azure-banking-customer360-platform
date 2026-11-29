@@ -1,0 +1,29 @@
+cat > .gitignore <<'EOF'
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated banking datasets and Spark outputs
+data/
+spark-warehouse/
+metastore_db/
+derby.log/
+
+# IDE and operating system
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+EOF
